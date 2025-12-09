@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(where:*)",
+      "Bash(dir \"C:\\Users\\Steve.Harlow\\CascadeProjects\\info-worker-demo\\*.md\" /b)",
+      "Bash(dir:*)",
+      "Bash(npm install:*)",
+      "Bash(md-to-pdf:*)",
+      "Bash(ls:*)",
+      "WebSearch",
+      "Bash(npx md-to-pdf:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
